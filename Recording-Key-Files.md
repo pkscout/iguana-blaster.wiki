@@ -113,7 +113,7 @@ pulse 917
 ## Testing Your Key Files
 If you want to test your key, you can use igclient:
 
-igclient --send PathToKey\KEYNAME.txt
+`igclient --send PathToKey\KEYNAME.txt`
 
 If all went well you should get `success` back from igclient.  And if you have the IR blaster in place, you will probably notice your device do something.  When testing the digit keys, I turned on the TV and then watched to see if I got the beginning of a channel change on my cablebox.
 
