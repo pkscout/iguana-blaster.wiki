@@ -11,4 +11,4 @@
 
 # Using
 [Standalone and Client Usage](Standalone-and-Client-Usage)
-[Server Usage](Server-Usage)
+[Server Usage](Sever-Usage)
