@@ -13,7 +13,9 @@ Go to the [Iguanaworks download page for RPM based Linux systems](https://www.ig
 The Iguanaworks folks are no longer maintaining a repository for the Raspberry Pi.  It is still possible to install the software using the DEB repository, but it takes some extra steps.
 ### Add the repository
 `sudo nano /etc/apt/sources.list.d/iguanaworks.list`
-add deb [trusted=yes] http://ppa.launchpad.net/iguanaworks/iguanair/ubuntu cosmic main
-save and quit
 
+In the nano editor window, type:
+`deb [trusted=yes] http://ppa.launchpad.net/iguanaworks/iguanair/ubuntu cosmic main`
+
+Quit nano (nano will prompt you to save the file before you exit).
 
