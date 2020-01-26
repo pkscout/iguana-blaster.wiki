@@ -58,7 +58,7 @@ etc.
 
 You need to go through and delete any line that doesn't start with pulse or space. You probably only need to do the first 100 or so lines, as when we're done you're going to have a 47 line long file.  Once you've done that, remove the two spaces at the beginning of each line and remove the colons after space and pulse.
 
-Now to find the actual key code.  Look for the first pulse entry.  That's the beginning of the key code.  You can delete everything before that.  Now look for a space that's AFTER the beginning of the key code that's pretty large (probably over 20000).  The pulse just before that is the end of the key code. If you deleted everything before the first pulse, that last pulse should be at (or at least around) line 47.  Save that file in the iguana-blast data/keys directory.  It should look like this when you're done:
+Now to find the actual key code.  Look for the first pulse entry.  That's the beginning of the key code.  You can delete everything before that.  Now look for a space that's AFTER the beginning of the key code that's pretty large (probably over 20000).  The pulse just before that is the end of the key code. If you deleted everything before the first pulse, that last pulse should be at (or at least around) line 47.  Save that file in the iguana-blaster `data/keys` directory.  It should look like this when you're done:
 
 ```
 pulse 3370
