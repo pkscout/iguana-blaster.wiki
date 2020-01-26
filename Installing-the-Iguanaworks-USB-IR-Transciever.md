@@ -53,7 +53,7 @@ On Linux systems type:
 
 On Windows systems type:
 
-`"C:\Program Files(x86)\iguanaIR\igclient.exe --get-version"`
+`"C:\Program Files(x86)\iguanaIR\igclient.exe" --get-version`
 
 If all went well, you should get back a response that looks like:
 
