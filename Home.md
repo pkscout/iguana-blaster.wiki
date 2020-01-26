@@ -1,0 +1,1 @@
+Iguana Blaster is a python command line tool to send IR signals to other devices via an IguanaWorks USB IR Transciever (available at [https://www.iguanaworks.net/products/usb-ir-transceiver/](https://www.iguanaworks.net/products/usb-ir-transceiver/)).
