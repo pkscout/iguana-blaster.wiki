@@ -6,8 +6,8 @@ iguana blaster uses Python3.  Most Linux installs at this point should have Pyth
 Download the most current zip file from [the Releases page](https://github.com/pkscout/iguana-blaster/releases).  You may unzip it where ever you like.
 
 iguana-blaster can work in two ways.
-1. As an application on a single machine that has access to both the analog encoder and the Iguanaworks IR transciever.
-2. As a client/server pair.  In this mode the client **DOES NOT** have to have the Iguanaworks software installed, but it does need to be able to talk to the iguana-blaster server via websockets.  The server has to have the Iguanaworks software installed on it so it can send the IR commands the client asks it to send.
+1. As an application on a single machine that has the Iguanaworks software installed and access to both the analog encoder and the Iguanaworks IR transciever.
+2. As a client/server pair.  In this mode the client **DOES NOT** have to have the Iguanaworks software installed, but it does need to be able to talk to the iguana-blaster server via websockets.  The server has to have the Iguanaworks software installed as well as access to both the analog encoder and the Iguanaworks IR transciever so it can send the IR commands the client asks it to send.
 
 All needed files for either mode are included in the zip file for iguana-blaster, so if you are using client/server mode, just download the zip file twice and install it on both machines.
 
