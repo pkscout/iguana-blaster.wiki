@@ -1,5 +1,7 @@
 Technically there is no key recording software from IguanaWorks.  But the igclient has a receive mode that will display the pulses/spaces it receives, and you can output that to a text file, do some editing, and have a key file the igclient can send.
 
+There are some sample keys from a Spectrum URC1056A03 remote, and if you want to try them with your set top box you can. Just copy the files in `examples/keys/` to `data/keys`.
+
 ## Running igclient
 **On Windows:**<br />
 The Iguanaworks installer doesn't add the application directory to the path, so the easier thing to do is cd to the right directory and then run the client from there.
