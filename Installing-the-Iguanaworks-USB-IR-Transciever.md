@@ -25,7 +25,7 @@ In the nano editor window, type:<br />
 
 Quit nano (nano will prompt you to save the file before you exit).
 
-Now update the repositories and install the software:<br />
+### Install the Software
 ```
 sudo apt-get update
 sudo apt-get install iguanair
