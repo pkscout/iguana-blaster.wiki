@@ -1,1 +1,1 @@
-Using iguana-blaster in client mode is the same as using it in standalone mode.  Please see the standalone mode usage section on how to use iguana-blaster in client mode.
+Using iguana-blaster in client mode is the same as using it in standalone mode.  Please see the standalone usage page for information on how to use iguana-blaster in client mode.
