@@ -6,9 +6,11 @@
 [Installing iguana-blaster](Installing-iguana-blaster)
 
 # Configuring
-[Standalone and Client Configuration](Standalone-and-Client-Configuration)<br />
+[Standalone Configuration](Standalone-Configuration)<br />
+[Client Configuration](Client-Configuration)<br />
 [Server Configuration](Server-Configuration)
 
 # Using
-[Standalone and Client Usage](Standalone-and-Client-Usage)<br />
+[Standalone Usage](Standalone-Usage)<br />
+[Client Usage](Client-Usage)<br />
 [Server Usage](Sever-Usage)
