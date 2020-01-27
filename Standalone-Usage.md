@@ -12,13 +12,16 @@ optional arguments:
   -n POSTCHANNEL, --postchannel POSTCHANNEL
                         the command to send after the channel number
   -b PRECMD, --precmd PRECMD
-                        the string of commands (separated by pipe) to send before any other commands
+                        the string of commands (separated by pipe) to
+                        send before any other commands
   -e POSTCMD, --postcmd POSTCMD
-                        the string of commands (separated by pipe) to send after any other commands
+                        the string of commands (separated by pipe) to
+                        send after any other commands
   -w WAIT, --wait WAIT  the amount of time (in seconds) to wait between commands
   -a, --forcepre        force pre commands to run no matter what
   -o, --forcepost       force post commands to run no matter what
-  -g, --analogcheck     check the analog encoder file and try channel again if not present
+  -g, --analogcheck     check the analog encoder file and try channel
+                        again if not present
 ```
 
 ### Notes:
