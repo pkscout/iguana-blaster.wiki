@@ -20,7 +20,7 @@ Have your remote ready to do key presses and make sure you can actually point at
 
 `igclient --receiver-on --sleep 3 > home/pi/staging/KEY_THENAME.txt`
 
-Everything after the > is up to you.  You need somewhere you can store the generated files temporarily.  Repeat this for every key you want to record.  If your recording the numeric digits, I recommend naming them as KEY_0.txt, KEY_1.txt, etc.  That's the default the iguana-blaster program is expecting (although you can change that in the settings).
+Everything after the > is up to you.  You need somewhere you can store the generated files temporarily.  Repeat this for every key you want to record.  If your recording the numeric digits, I recommend naming them as KEY_0.txt, KEY_1.txt, etc.  That's the default iguana-blaster is expecting (although you can change that in the settings).
 
 ## Editing the Files to Create a Key File
 Once you've recorded a bunch of keys, you're going to have to edit each file.  Each file
