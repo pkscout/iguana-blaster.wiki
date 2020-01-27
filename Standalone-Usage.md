@@ -38,7 +38,7 @@ With NextPVR4 there is an analog device type called HDPVR that allows you to pro
 **Executable:** `C:\Python38\pythonw.exe`<br />
 **Paramaters:** `C:\path\to\iguana-blaster\execute.py -c {channel}`
 
-### Changing Channels with NextPVR5
+### Changing Channels in NextPVR5
 As far as I know, any device that needs an external channel change is considered an Extra device by NextPVR5.  Configuring an Extra device is beyond the scope of this document.  You can find more information about setting up Extra devices in the [NextPVR5 wiki](https://github.com/sub3/NextPVR/wiki/Extras).  That said, here's a simple example of and Extras shell script on Linux that changes the channels with iguana-blaster and then opens the stream from a network based analog encoder.
 
 ```
