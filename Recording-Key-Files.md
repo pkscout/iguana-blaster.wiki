@@ -4,7 +4,7 @@ There are some sample keys from a Spectrum URC1056A03 remote, and if you want to
 
 ## Running igclient
 **On Windows:**<br />
-The Iguanaworks installer doesn't add the application directory to the path, so the easier thing to do is cd to the right directory and then run the client from there.
+The Iguanaworks installer doesn't add the application directory to the path, so the easiest thing to do is cd to the right directory and then run the client from there.
 ```
 cd "C:\Program Files(x86)\IguanaIR\"
 igclient.exe
