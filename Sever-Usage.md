@@ -25,7 +25,7 @@ The easiest thing to do is to create a batch file with this command:
 
 You'll need to put in the correct Python path and path to the iguana-blaster script.  Unfortunately this spawns a command window, but if you're running this on a Windows machine that isn't used by people day to day, that's fine.  If you want to stop the server, just type `CTRL-C` in the command window.  Windows is not one of my strong suits, so getting this to run without a command window opening isn't something I know how to do.  If someone has suggestions, I'll update the wiki.
 
-## On All Other Platforms
+### On All Other Platforms
 Most Linux platforms use `systemctl` to control things that run in the background.  If you are on a system that doesn't, hopefully this example will be enough to help you get it setup.
 
 Create a file in systemd called blaster.service:
