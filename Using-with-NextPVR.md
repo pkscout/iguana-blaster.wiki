@@ -19,7 +19,7 @@ exit $?
 ## Checking the Set Top Box with a Scheduled Recording
 It's possible to have the script check a scheduled recording just like it does with LiveTV, but there is a little extra work to do.  NextPVR needs to tell iguana-blaster where the recording file is in a way the iguana-blaster will be able to use.  To do that we need to add a Parallel Processing script to NextPVR.
 
-#### On Windows
+### On Windows
 On Windows the file you need to create is ParallelProcessing.bat, and it needs to include the following:
 
 ```
