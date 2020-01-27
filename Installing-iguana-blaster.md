@@ -12,7 +12,7 @@ iguana-blaster can work in two ways.
 All needed files for either mode are included in the zip file for iguana-blaster, so if you are using client/server mode, just download the zip file twice and install it on both machines.
 
 ### Additional Install Instructions for Client/Server Mode
-If you are going to use Client/Server mode, you will need to install an additional python module on the client machine in order to communicate with the server using pip3.  The Windows Python install includes pip3, so if your on Windows you shouldn't need to install anything.  On Linux/MacOSX use your package manager to install pip3.  Once installed you install the needed component by typing:
+If you are going to use Client/Server mode, you will need to install an additional python module on the client machine (using pip3 would be my suggestion) in order to communicate with the server.  The Windows Python install includes pip3, so if your on Windows you shouldn't need to install anything.  On Linux/MacOSX use your package manager to install pip3.  Once installed you install the needed component by typing:
 
 **On Windows**<br />
  `pip3 install websocket-client`
