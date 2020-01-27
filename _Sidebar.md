@@ -15,3 +15,4 @@
 [Standalone Usage](Standalone-Usage)<br />
 [Client Usage](Client-Usage)<br />
 [Server Usage](Sever-Usage)
+[Using with NextPVR](https://github.com/pkscout/iguana-blaster/wiki/Using-with-NextPVR)
