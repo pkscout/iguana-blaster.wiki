@@ -1,4 +1,4 @@
-Configuring iguana-blaster in client mode is 99% the same as configuring it in standalone mode.  There are three additional options for client mode below.  Other than that, please see the standalone configuration page for information on configuring iguana-blaster.
+Configuring iguana-blaster in client mode is 99% the same as configuring it in standalone mode.  There are three additional options for client mode below.  In addition, `path_to_IGC` is ignored for client mode.  Other than that, please see the standalone configuration page for information on configuring iguana-blaster.
 
 `blaster_type = 'iguanair-websocket'`<br />
 This is required to activate client/server mode.
