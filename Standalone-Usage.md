@@ -50,10 +50,10 @@ curl  http://172.16.1.4/0.ts
 wait
 exit $?
 ```
-## Checking the Set Top Box with a Scheduled Recording
+### Checking the Set Top Box with a Scheduled Recording
 It's possible to have the script check a scheduled recording just like it does with LiveTV, but there is a little extra work to do.  NextPVR needs to tell iguana-blaster where the recording file is in a way the iguana-blaster will be able to use.  To do that we need to add a Parallel Processing script to NextPVR.
 
-### On Windows
+#### On Windows
 On Windows the file you need to create is ParallelProcessing.bat, and it needs to include the following:
 
 ```
@@ -68,7 +68,7 @@ IF %2 GEQ 1100 ECHO %1 > "C:\CustomApps\iguana-blaster\data\recordingpath-%2.txt
 
 In this example the file only gets created if NextPVR is tuning to channel 1016 or any channel 1100 or greater.  So if you're analog encoder only tunes certain channels you can make sure the file is only created.
 
-### On Other Platforms
+#### On Other Platforms
 For other platforms, NextPVR uses ParallelProcessing.sh, and it would need to include the following:
 
 ```
