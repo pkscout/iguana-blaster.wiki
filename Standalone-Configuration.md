@@ -31,44 +31,44 @@ This is the time the server will wait between sending one command and the next. 
 **irc** (default: '1234')<br />
 Allows you to send the IR command to one or more of the ir channels available to the device.  Depending on the Iquana USB blaster you got, you have either 2 or 4 channels available (see https://www.iguanaworks.net/wiki/hardware).  By default this script sends an IR signal on all channels (so you don't have to worry about what version you have or where you plug anything in).  If you're having problems with the IR signal not reaching your device, you might want to tell the script to only use the channel you're using.  To send to channels 1 and 3 you would use --irc 13. For just channel 4 you would use --irc 4.
 
-**post_channel** (default '')<br />
+**post_channel** (default: '')<br />
 If your set top box requires a command or set of commands after the channel number (like Enter), you can put it here.  The string is the name of the key file you created for that remote command (without the extension).  So something like:
 
 `post_channel = 'ENTER'`
 
 For this option as well as `pre_cmd`, `post_cmd`, and `analog_fail_cmds` you can use a pipe symbol `|` to separate commands, meaning you can send more than one command.  Two pipes in a row represent a delay for `wait_between` seconds (helpful if you have to time commands some).
 
-**pre_cmd** (default '')<br />
+**pre_cmd** (default: '')<br />
 This is an optional way to send a command or set of commands before the channel change.  This can be helpful if you have a set top box with discrete power on and power off commands.  To make sure the box is on you can send the POWERON command before the channel change (perhaps with some delay after it to make sure the box comes on).
 
-**post_cmd** (default '')<br />
+**post_cmd** (default: '')<br />
 This is an optional way to send a command or set of commands after the channel change.  I'm honestly not sure what the use case for this is, but it is an option.
 
-**ignore_precmd_for** (default 0)<br />
+**ignore_precmd_for** (default: 0)<br />
 If you only want to send the precommand once in awhile (like maybe assume that if the set top box is on it'll probably be on an hour later), you can add this setting.  The number is the number of minutes before the app will send the precommand again.
 
-**ignore_postcmd_for** (default 0)<br />
+**ignore_postcmd_for** (default: 0)<br />
 Same as the above setting but for the post command.
 
-**livetv_dir** (default '')<br />
+**livetv_dir** (default: '')<br />
 If you set this to the directory your DVR saves the LiveTV buffer in, the app can check to see if the file has been created and, if it hasn't been, assume your set top box is off and issue the commands in `analog_fail_cmds` below and then tune the channel.
 
-**livetv_ext** (default '.ts')<br />
+**livetv_ext** (default: '.ts')<br />
 The app assumes the live TV file is a ts file.  If it's something different, add this setting with the correct extension.  Make sure to include to dot at the beginning.
 
-**analog_alt_check** (default False)<br />
+**analog_alt_check** (default: False)<br />
 Some analog encoders are continuously streaming even if the source device (your set top box) is off.  If you set this to True (this is a Python boolean, so capitalization counts), then the app will look at the file size after a few seconds.  If it's below `analog_threshold` (below), the app will assume the set top box is off, try and turn it on, and then send the channel again.
 
-**analog_threshold** (default 1024)<br />
+**analog_threshold** (default: 1024)<br />
 The size in megabytes (MB) the file has to be to assume the set top box is on.  If the file is smaller than this, the app will try and turn the set top box on and tune to the correct channel.
 
-**analog_wait** (default 6)<br />
+**analog_wait** (default: 6)<br />
 The number of seconds for the app to wait before checking for the LiveTV file.  The script can also check for a recording file, but that requires some additional setup within the DVR.  More info on that is available on the Standalone Usage page.
 
-**analog_fail_cmds** (default '')<br />
+**analog_fail_cmds** (default: '')<br />
 The commands to send to the set top box if the analog encoder isn't recording anything.
 
-**aborttime** (default 10)<br />
+**aborttime** (default: 10)<br />
 The amount of time to wait before assuming there is a problem and aborting the script.
 
 **logbackups** (default: 1)<br />
