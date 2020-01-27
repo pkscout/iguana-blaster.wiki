@@ -72,8 +72,8 @@ In this example the file only gets created if NextPVR is tuning to channel 1016 
 For other platforms, NextPVR uses ParallelProcessing.sh, and it would need to include the following:
 
 ```
-# this tells the IR blaster software where the recording file for analog encoded channels are
-# so it can make sure they're working
+# this tells the IR blaster software where the recording file for analog
+# encoded channels are so it can make sure they're working
 
 # in this example the file is only created for channels 1016 and 1100 and up
 
