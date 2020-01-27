@@ -57,6 +57,11 @@ It's possible to have the script check a scheduled recording just like it does w
 On Windows the file you need to create is ParallelProcessing.bat, and it needs to include the following:
 
 ```
+rem this tells the IR blaster software where the recording file for analog encoded channels are
+rem so it can make sure they're working
+
+rem in this example the file is only created for channels 1016 and 1100 and up
+
 IF %2 EQU 1016 ECHO %1 > "C:\CustomApps\iguana-blaster\data\recordingpath-%2.txt"
 IF %2 GEQ 1100 ECHO %1 > "C:\CustomApps\iguana-blaster\data\recordingpath-%2.txt"
 ```
