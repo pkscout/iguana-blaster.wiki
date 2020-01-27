@@ -1,7 +1,7 @@
 ## General Usage
 ```
 usage: execute.py [-h] [-c CHANNEL | -m CMDS] [-i IRC] [-n POSTCHANNEL]
-                  [-b PRECMD] [-e POSTCMD] [-w WAIT] [-a] [-o] [-g]
+                  [-b PRECMD] [-e POSTCMD] [-w WAIT] [-a] [-o]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -20,8 +20,6 @@ optional arguments:
   -w WAIT, --wait WAIT  the amount of time (in seconds) to wait between commands
   -a, --forcepre        force pre commands to run no matter what
   -o, --forcepost       force post commands to run no matter what
-  -g, --analogcheck     check the analog encoder file and try channel
-                        again if not present
 ```
 
 ### Notes:
