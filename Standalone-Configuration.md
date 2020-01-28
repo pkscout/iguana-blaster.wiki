@@ -1,7 +1,7 @@
 For most circumstances you will be able to run the standalone app without any additional configuration.  If you do need to override any of the default settings, create a file called `settings.py` in the iguana-blaster `data` folder.  All settings are in `setting_name = value` (for numbers) or `setting_name = 'value'` (for strings) format unless otherwise noted.  Many of these settings can be overridden at the command line.  More information is available about that in the usage section.
 
 **dvr_type** (default: 'nextpvr')<br />
-Every DVR will create the LiveTV and recording files differently, so iguana-blaster can be configured to work with a number of different DVRs when checking to see if the analog recording is working right.  At least in theory.  Currently the only supported DVR is NextPVR, so changing this setting will break iguana-blaster.  In the future when other DVRs are added you'll be able to select your DVR type with this setting.
+Every DVR will create the LiveTV and recording files differently, so iguana-blaster can be configured to work with a number of different DVRs when checking to see if the analog recording is working right.  At least in theory.  Currently the only supported DVR is NextPVR, so changing this setting will cause iguana-blaster put a note in the log and quit without doing anything.  In the future when other DVRs are added you'll be able to select your DVR type with this setting.
 
 **path_to_IGC** (default: '')<br />
 By default the server assumes the igclient has been installed in the normal location for your platform.  You only need to have this setting if you installed it in a non-standard location.
