@@ -1,11 +1,13 @@
 For most circumstances you will be able to run record.py without any additional configuration.  To run it, change directories so you're in the iguana-blaster folder.
 
 ### On Windows
-`"C:\Program Files\Python38\python.exe" record.py` (path may vary depending on your Python install)
+`"C:\Program Files\Python38\python.exe" record.py`<br />
+(path may vary depending on your Python install)
 
 ### All Other Platforms
 `python3 record.py`
 
+## Usage
 You will be prompted to input the key you want to record (1,2,3, POWER, etc.).  Once you enter the key, you have 3 seconds to press the remote key **ONCE** while pointed at the Iguanaworks IR Transceiver.  The script will then create a key file in data/keys that is appropriate for use with iguana-blaster.  You'll be returned to the prompt so you can do another key.  When you're done, just hit ENTER without entering a key name and the program will exit.
 
 If you do need to override any of the default settings, create a file called `settings_record.py` in the iguana-blaster `data` folder.  All settings are in `setting_name = value` (for numbers) or `setting_name = 'value'` (for strings) format.
