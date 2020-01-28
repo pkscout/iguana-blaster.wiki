@@ -5,6 +5,8 @@
 [Installing the IR Transciever](Installing-the-Iguanaworks-USB-IR-Transciever)<br />
 [Installing iguana-blaster](Installing-iguana-blaster)
 [Recording Key Files](Recording-Key-Files)
+[Manually Recording Key Files](Manually-Recording-Key-Files)
+
 
 # Configuring
 [Standalone Configuration](Standalone-Configuration)<br />
