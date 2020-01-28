@@ -1,4 +1,4 @@
-Technically there is no key recording software from IguanaWorks.  But the igclient has a receive mode that will display the pulses/spaces it receives, and you can output that to a text file, do some editing, and have a key file the igclient can send.
+I recommend you use the record.py command line tool to record remote commands, but if that isn't working for some reason, you can do it manually.  The igclient has a receive mode that will display the pulses/spaces it receives, and you can output that to a text file, do some editing, and have a key file the igclient can send.
 
 There are some sample keys from a Spectrum URC1056A03 remote, and if you want to try them with your set top box you can. Just copy the files in `examples/keys/` to `data/keys`.
 
@@ -118,5 +118,3 @@ If you want to test your key, you can use igclient:
 `igclient --send /path/to/iguana_blaster/data/keys/KEYNAME.txt`
 
 If all went well you should get `success` back from igclient.  And if you have the IR blaster in place, you will probably notice your device do something.  When testing the digit keys, I turned on the TV and then watched to see if I got the beginning of a channel change on my cablebox.
-
-That's it.  I don't think it's that hard, but it is kind of tedious.  I wish the IguanaWorks folks had a tool that would generate the pulse files for me, but at least this gets the job done.
