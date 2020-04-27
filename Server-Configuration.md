@@ -1,4 +1,4 @@
-For most circumstances you will be able to run the server without any additional configuration.  If you do need to override any of the default settings, create a file called `settings_server.py` in the iguana-blaster `data` folder.  All settings are in `setting_name = value` (for numbers) or `setting_name = 'value'` (for strings) format.
+For most circumstances you will be able to run the server without any additional configuration.  If you do need to override any of the default settings, create a file called `settings_server.py` in the iguana-blaster `data` folder (if the folder doesn't exist, you should create it).  All settings are in `setting_name = value` (for numbers) or `setting_name = 'value'` (for strings) format.
 
 **path_to_IGC** (default: '')<br />
 By default the server assumes the igclient has been installed in the normal location for your platform.  You only need to have this setting if you installed it in a non-standard location.
