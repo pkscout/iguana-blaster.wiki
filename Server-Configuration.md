@@ -1,7 +1,8 @@
 For most circumstances you will be able to run the server without any additional configuration.  If you do need to override any of the default settings, create a file called `settings_server.py` in the iguana-blaster `data` folder (if the folder doesn't exist, you should create it).  All settings are in `setting_name = value` (for numbers) or `setting_name = 'value'` (for strings) format.
 
 **path_to_IGC** (default: '')<br />
-By default the server assumes the igclient has been installed in the normal location for your platform.  You only need to have this setting if you installed it in a non-standard location.
+By default the server assumes the igclient has been installed in the normal location for your platform.  You only need to have this setting if you installed it in a non-standard location.  
+**Note:** The path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
 
 **key_ext** (default: '.txt')<br />
 By default the server assumes that the extension for the key files is `.txt`. If for some reason you need them to have a different extension, you can change it here.  Make sure it include the dot at the beginning.
