@@ -1,6 +1,6 @@
 ## General Usage
 ```
-usage: execute.py [-h] [-c CHANNEL | -m CMDS] [-i IRC] [-n POSTCHANNEL]
+usage: execute.py [-h] (-c CHANNEL | -m CMDS) [-i IRC] [-n POSTCHANNEL]
                   [-b PRECMD] [-e POSTCMD] [-w WAIT] [-a] [-o]
 
 optional arguments:
