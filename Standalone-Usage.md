@@ -27,4 +27,4 @@ optional arguments:
 * An empty pipe in a command string is interpreted as an extra wait.
 * `-c` and `-m` CANNOT be used together. You will get a command line error if you try.
 * `-n` is ignored if you don't use `-c`
-* By using -i in the command and properly configuring your DVR software, it is possible to control up to 4 different set top boxes with a single instance of the app.
+* By using `-i` in the command and properly configuring your DVR software, it is possible to control up to 4 different set top boxes with a single instance of the app.
