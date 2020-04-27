@@ -4,7 +4,8 @@ For most circumstances you will be able to run the standalone app without any ad
 Every DVR will create the LiveTV and recording files differently, so iguana-blaster can be configured to work with a number of different DVRs when checking to see if the analog recording is working right.  At least in theory.  Currently the only supported DVR is NextPVR, so changing this setting will cause iguana-blaster put a note in the log and quit without doing anything.  In the future when other DVRs are added you'll be able to select your DVR type with this setting.
 
 **path_to_IGC** (default: '')<br />
-By default the server assumes the igclient has been installed in the normal location for your platform.  You only need to have this setting if you installed it in a non-standard location. **Note:** The path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
+By default the server assumes the igclient has been installed in the normal location for your platform.  You only need to have this setting if you installed it in a non-standard location.  
+**Note:** The path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
 
 **digit_map** (default is a Python dict)<br />
 This maps the digits 0 - 9 to a filename.  By default the file is KEY_<NUMBER> (i.e. KEY_1), but if you need to have a different naming structure, you can provide a different dict.  Here's the format of the dict:
