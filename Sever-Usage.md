@@ -4,14 +4,15 @@ For testing purposes you can run the server from the command line.  Any logging 
 ### On Windows
 Make sure your in the iguana-blaster directory and then type:
 
-`"C:\Program Files\Python38\python.exe" server.py` (path may vary depending on your Python install)
+`"C:\Program Files\Python38\python.exe" execute.py server`  
+(path may vary depending on your Python install)
 
 The server will run in the command window until terminated by `CTRL-C`.
 
 ### All Other Platforms
 Make sure your in the iguana-blaster directory and then type:
 
-`python3 server.py`
+`python3 execute.py server`
 
 The server will run in the current session until terminated by `CTRL-C`.
 
@@ -21,7 +22,7 @@ Once you're done with testing, you'll want a way for the server to start automat
 ### On Windows
 The easiest thing to do is to create a batch file with this command:
 
-`"C:\Program Files\Python38\python.exe" "C:\path\to\iguana-blaster\server.py"`
+`"C:\Program Files\Python38\python.exe" "C:\path\to\iguana-blaster\execute.py server"`
 
 You'll need to put in the correct Python path and path to the iguana-blaster script.  Unfortunately this spawns a command window, but if you're running this on a Windows machine that isn't used by people day to day, that's fine.  If you want to stop the server, just type `CTRL-C` in the command window.  Windows is not one of my strong suits, so getting this to run without a command window opening isn't something I know how to do.  If someone has suggestions, I'll update the wiki.
 
@@ -43,7 +44,7 @@ After = network.target
 Type = simple
 User = pi
 KillSignal = SIGINT
-ExecStart = /usr/bin/python3 /home/pi/iguana-blaster/server.py
+ExecStart = /usr/bin/python3 /home/pi/iguana-blaster/execute.py server
 
 [Install]
 WantedBy = multi-user.target
