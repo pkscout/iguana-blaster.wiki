@@ -28,8 +28,8 @@ rem encoded channels are so it can make sure they're working
 
 rem in this example the file is only created for channels 1016 and 1100 and up
 
-IF %2 EQU 1016 ECHO %1 > "C:\CustomApps\iguana-blaster\data\recordingpath-%2.txt"
-IF %2 GEQ 1100 ECHO %1 > "C:\CustomApps\iguana-blaster\data\recordingpath-%2.txt"
+IF "%2" EQU "1016" ECHO "%1" > "C:\CustomApps\iguana-blaster\data\recordingpath-%2.txt"
+IF "%2" GEQ "1100" ECHO "%1" > "C:\CustomApps\iguana-blaster\data\recordingpath-%2.txt"
 ```
 
 In this example the file only gets created if NextPVR is tuning to channel 1016 or any channel 1100 or greater.  So if you're analog encoder only tunes certain channels you can make sure the file is only created.
@@ -45,7 +45,7 @@ For other platforms, NextPVR uses ParallelProcessing.sh, and it would need to in
 
 if [ "$2" -eq "1016" ] || [ "$2" -ge "1100" ]
 then
-    echo $1 > /config/scripts/iguana-blaster/data/recordingpath-$2.txt
+    echo "$1" > "/config/scripts/iguana-blaster/data/recordingpath-$2.txt"
 fi
 ```
 
