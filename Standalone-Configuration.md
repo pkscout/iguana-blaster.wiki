@@ -3,6 +3,18 @@ For most circumstances you will be able to run the standalone app without any ad
 **dvr_type** (default: 'nextpvr')<br />
 Every DVR will create the LiveTV and recording files differently, so iguana-blaster can be configured to work with a number of different DVRs when checking to see if the analog recording is working right.  At least in theory.  Currently the only supported DVR is NextPVR, so changing this setting will cause iguana-blaster put a note in the log and quit without doing anything.  In the future when other DVRs are added you'll be able to select your DVR type with this setting.
 
+**dvr_host** (default: '127.0.0.1') **NEW FOR 3.x** <br />
+The IP of your DVR.
+
+**dvr_port** (default: 8866) **NEW FOR 3.x** <br />
+The port on which your DVR communiates.
+
+**dvr_user** (default: '') **NEW FOR 3.x** <br />
+The user name if your DVR requires authentication (for NextPVR this is not needed).
+
+**dvr_auth** (default: '0000') **NEW FOR 3.x** <br />
+The password (or in NextPVR the PIN) if your DVR requires authentication.
+
 **path_to_IGC** (default: '')<br />
 By default the server assumes the igclient has been installed in the normal location for your platform.  You only need to have this setting if you installed it in a non-standard location.  
 **Note:** The path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
@@ -51,11 +63,14 @@ If you only want to send the precommand once in awhile (like maybe assume that i
 **ignore_postcmd_for** (default: 0)<br />
 Same as the above setting but for the post command.
 
-**livetv_dir** (default: '')<br />
+**livetv_dir** (default: '') **DEPRECIATED AND UNUSED IN 3.x ONWARD**<br />
 If you set this to the directory your DVR saves the LiveTV buffer in, the app can check to see if the file has been created and, if it hasn't been, assume your set top box is off and issue the commands in `analog_fail_cmds` below and then tune the channel.
 
-**livetv_ext** (default: '.ts')<br />
+**livetv_ext** (default: '.ts') **DEPRECIATED AND UNUSED IN 3.x ONWARD**<br />
 The app assumes the live TV file is a ts file.  If it's something different, add this setting with the correct extension.  Make sure to include to dot at the beginning.
+
+**analog_check** (default: False) **NEW FOR 3.x** <br />
+If enabled, the app can check to see if the file has been created and, if it hasn't been, assume your set top box is off and issue the commands in `analog_fail_cmds` below and then tune the channel.
 
 **analog_alt_check** (default: False)<br />
 Some analog encoders are continuously streaming even if the source device (your set top box) is off.  If you set this to True (this is a Python boolean, so capitalization counts), then the app will look at the file size after a few seconds.  If it's below `analog_threshold` (below), the app will assume the set top box is off, try and turn it on, and then send the channel again.
