@@ -3,7 +3,7 @@ iguana blaster uses Python3.  Most Linux installs at this point should have Pyth
 
 ## iguana-blaster software
 
-Download the most current zip file from [the Releases page](https://github.com/pkscout/iguana-blaster/releases).  You may unzip it where ever you like.
+Download the most current zip file from [the Releases page](https://github.com/pkscout/iguana-blaster/releases).  You may unzip it where ever you like.  Please note that version 3.x and later work **ONLY** with NextPVR 5.  If you are still using NextPVR 4 then you need to use the 2.x version of this app.
 
 iguana-blaster can work in two ways.
 1. As an application on a single machine that has the Iguanaworks software installed and access to both the analog encoder and the Iguanaworks IR transciever.
